@@ -18,46 +18,42 @@ Checked December 2026. GitHub figures come from [GitHub's docs](https://docs.git
 ```mermaid
 flowchart TD
   O[Organisation] --> B[Project board: Krafter Labs]
-  B --> P[Product field: one value per product]
-  P --> E[Epic: an issue of type Epic]
-  E --> T[Sub-issues: Feature, Task, Bug, Issue]
-  O --> Tm[Team: one per product]
-  Tm -.owns.-> P
+  B --> Tm[Team field: one value per product]
+  Tm --> E[Epic: an issue with the epic label]
+  E --> T[Sub-issues: Feature, Task, Bug]
 ```
 
 | Level | GitHub feature |
 |---|---|
-| Product | **Product** field on the board (up to 50 values) |
-| Epic | Issue of type Epic with sub-issues (100 per parent, 8 levels) |
+| Team (the product) | **Team** field on the board: Freehold, ACP, Touchstone, Organisation |
+| Repository | Built-in **Repository** field. ACP includes `homebrew-tap`; Organisation is every repository without its own team, and work in no repository |
+| Epic | Issue labelled `epic`, with sub-issues |
 | Ticket | Sub-issue, or a standalone issue |
 | Release | Milestone, per repository, named like the release tag |
-| Team | Organisation team per product |
 
 | Type | Use |
 |---|---|
-| Bug | The product behaves wrongly |
-| Issue | A problem or question not yet known to be a bug |
-| Feature | New or better behaviour for users |
-| Task | Planned work: chores, docs, operations |
-| Epic | An outcome made of several tickets |
+| Epic | A large goal split into features, tasks and bugs |
+| Feature | Something new a user can see or do |
+| Task | Work that has to happen: test, set up, decide, research |
+| Bug | Something that behaves wrongly |
 
-Labels are only for states that have no field: `needs-triage` and `blocked`.
+Labels: `epic` (there is no Epic issue type), `P0` and `P1` (to filter before the Priority field is filled), `needs-triage`.
 
 ### One board, many views
 
-One board, with a saved view per product (`product:"Freehold"`). Give a product its own board only if it needs different fields or a different audience: auto-add workflows are limited, and copying a board does not copy them.
+One board, with a saved view per team (`team:"Freehold"`). Give a team its own board only if it needs different fields or a different audience: auto-add workflows are limited, and copying a board does not copy them.
 
 ### Fields and views
 
 | Field | Values |
 |---|---|
-| Status | Backlog, Ready, In progress, In review, Done |
-| Priority | P0 urgent, P1 this cycle, P2 soon, P3 someday |
-| Product | One per product |
-| Size | XS (hours), S (1 day), M (3 days), L (1 week), XL (split it) |
-| Start date, Target date | Used by the roadmap |
+| Status | To Do, In Progress, Done, Blocked |
+| Priority | P0 urgent, P1 next, P2 soon, P3 someday |
+| Team | Freehold, ACP, Touchstone, Organisation |
+| Start date, End date | Used by the roadmap |
 
-Views: **Triage**, **Board**, **Table**, **Roadmap** (epics), and one board per product.
+Views: **Board** (grouped by Status), **Table**, **Roadmap**, and one board per team.
 
 ## Public and private tickets
 
@@ -65,32 +61,34 @@ Everything in this repository is public. Never file private work here.
 
 ```mermaid
 flowchart LR
-  C[Public issue in community] -->|auto-add| B[(Private board)]
-  R[Issue in a private repository] -->|added when filed| B
+  F[Issue filed from a form] -->|added by the form| B[(Private board)]
+  C[Public report in community] -->|auto-add| B
+  S[Issue filed by the API or CLI] -->|added by hand| B
 ```
 
-- Private work is filed as an issue in the private repository of that code, then added to the same board (free). Pick the board under **Projects** on the issue, or run `gh issue create --project "Krafter Labs"`.
+- Private work is filed as an issue in the private repository of that code. A form adds it to the board if you can write to the board.
+- The forms do not apply to the API or CLI: run `gh issue create --project "Krafter Labs"`.
+- Nothing sets **Team** automatically: set it at triage.
 - Keep the board private. On a public board, people without repository access cannot see private issues, but they can see draft items and the board itself.
 - Keep a private epic and its tickets in private repositories.
-- Add new product values in the board's settings, not in files here.
+- Add new team values in the board's settings, not in files here.
 
-## Teams
+## Access
 
-Create one team per product (**Organisation → Teams**), add the people, then give the team **Write** on the board (**Project settings → Manage access**) and on its repositories.
+Create the `developers` team (**Organisation → Teams**), add the people, then give it **Write** on the board (**Project settings → Manage access**).
 
 ## Lifecycle
 
 ```mermaid
 flowchart LR
-  I[Issue filed] --> B[Backlog]
-  B -->|triage| Q{Accept?}
-  Q -->|no| X[Closed: not planned]
-  Q -->|yes| R[Ready]
-  R -->|pick up| P[In progress]
-  P -->|PR open| V[In review]
-  V -->|changes| P
-  V -->|merged| D[Done]
+  I[Issue filed] --> B[To Do]
+  B -->|pick up| P[In Progress]
+  P -->|PR merged| D[Done]
+  P -->|waiting on something| X[Blocked]
+  X --> P
 ```
+
+A pull request that says `Closes #N` (or `Closes owner/repo#N`) is linked to the card; merging it closes the issue.
 
 ## Triage
 
@@ -98,13 +96,13 @@ Weekly, and sooner for P0. In the **Triage** view, for each issue:
 
 1. Close duplicates and out-of-scope requests, with a reason.
 2. Ask for missing information.
-3. Set the type, Product, Priority and Size.
-4. Remove `needs-triage`. Move to Ready if it meets the definition of ready.
+3. Set the type, Team and Priority.
+4. Remove `needs-triage`.
 
 ## Definition of ready
 
 - What, Why, Impact and How are filled in, with testable acceptance criteria.
-- Type, Priority, Product and Size are set. Size is L or smaller.
+- Type, Priority and Team are set.
 - Nothing blocks it.
 
 ## Definition of done
@@ -116,13 +114,15 @@ Weekly, and sooner for P0. In the **Triage** view, for each issue:
 
 ## Weekly cycle
 
-1. **Start:** triage, then pick from the top of Ready by priority.
-2. **During:** move the card. Label `blocked` and comment why.
+1. **Start:** triage, then pick from the top of To Do by priority.
+2. **During:** move the card. Move it to Blocked and comment why.
 3. **End:** close what is done, publish release notes, carry over the rest.
 
-Limit work in progress: 2 per person in In progress, 3 in total in In review.
+Limit work in progress: 2 per person.
 
 ## Issues and pull requests
+
+The forms live only in [`krafterlabs/.github`](https://github.com/krafterlabs/.github/tree/master/.github/ISSUE_TEMPLATE). Never add templates to another repository.
 
 Every issue says **What, Why, Impact, How**. Tasks and epics also have **Release notes**. Use the [issue forms](https://github.com/krafterlabs/community/issues/new/choose). Tools that file issues without a form use these headings:
 
@@ -140,23 +140,21 @@ Pull requests describe What, Why, Impact and Release notes, and link the issue: 
 
 ## Setup
 
-For an organisation owner, once, with your own `gh` sign-in:
+Once, by an organisation owner, in the browser:
 
-```sh
-gh auth refresh -s admin:org,project,repo
-./scripts/setup-project.sh
-```
+1. **Organisation → Projects → New project → Board.** Name it `Krafter Labs` and keep it private.
+2. Set the **Status** options to To Do, In Progress, Done, Blocked.
+3. Add the fields: **Priority** and **Team** (single select, values above), **Start date** and **End date** (date).
+4. Add the views above.
 
-The script creates the issue types, the private project, fields, Status options, views, repository link and labels. Run it again after adding a product, to get that product's view.
-
-Then in the project's **Workflows**, which the script does not configure:
+Then in the project's **Workflows**:
 
 | Workflow | Setting |
 |---|---|
 | Auto-add to project | `community`, filter `is:issue`. Free allows one. It skips issues that already exist: use **Add item** for those |
-| Item added to project | Status: Backlog |
+| Item added to project | Status: To Do |
 | Item closed, Pull request merged | Status: Done |
 | Auto-archive items | `is:closed updated:<@today-4w` |
-| Auto-add sub-issues to project | Turn on, if listed |
+| Auto-add sub-issues to project | Turn on |
 
-Also set the Roadmap date fields to Start date and Target date.
+Also set the Roadmap date fields to Start date and End date.
