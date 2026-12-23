@@ -111,14 +111,11 @@ gh auth refresh -s project,repo
 ./scripts/setup-project.sh
 ```
 
-The script creates the project (public), fields, Status options, views, repository link, labels and the `PROJECT_URL` variable. It can be run again.
+The script creates the project (public), fields, Status options, views, repository link and labels. It can be run again.
 
-Then by hand:
+Then by hand, in the project UI, which the script does not configure. No token or secret is needed.
 
-1. Create a token with organisation **Projects: read and write** and, on `community`, **Issues: read-only** (fine-grained), then run `gh secret set PROJECT_TOKEN --repo krafterlabs/community`.
-
-And in the project UI, which the script does not configure:
-
+1. **Workflows, "Auto-add to project":** choose the `community` repository, filter `is:issue`, save and turn it on. It adds issues created or updated from then on.
 2. **Workflows:** set "Item added to project" to Backlog, and check that "Item closed" and "Pull request merged" set Done.
 3. **Roadmap view:** set the date fields to Start date and Target date.
 4. **Board view:** set the column limit on In review. The per-person limit is a team rule.
