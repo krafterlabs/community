@@ -8,13 +8,14 @@ This is a **control plane repository**—it contains no source code. It serves a
 
 - **Issue tracker** for bugs and feature requests (unified across all products)
 - **Release hub** for compiled binaries and release assets
-- **Public roadmap** (GitHub Projects) showing upcoming work
+- **Public record** of accepted work and its progress
 
 ## How to report issues
 
 Use the issue templates to file a bug or request a feature:
 
 - **[🐛 Bug Report](https://github.com/krafterlabs/community/issues/new?template=bug_report.yml)** — something is broken
+- **[❓ Issue](https://github.com/krafterlabs/community/issues/new?template=issue.yml)** — a problem or question
 - **[💡 Feature Request](https://github.com/krafterlabs/community/issues/new?template=feature_request.yml)** — suggest an improvement
 
 When filing an issue, **select your product name** from the dropdown. This helps us route your feedback to the right team.
@@ -30,7 +31,7 @@ Example release tags:
 
 ## Roadmap & timeline
 
-View the public roadmap at [Projects](https://github.com/orgs/krafterlabs/projects) to see what's being worked on and when features are expected to ship.
+Follow the [open epics](https://github.com/krafterlabs/community/issues?q=is%3Aissue+is%3Aopen+type%3AEpic) and [milestones](https://github.com/krafterlabs/community/milestones) to see what is being worked on.
 
 ## How we work
 

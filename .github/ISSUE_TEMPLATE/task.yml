@@ -1,13 +1,14 @@
-name: "🛠 Work item"
+name: "🛠 Task"
 description: A planned piece of work (maintainers)
-title: "[Work]: "
-labels: ["work-item", "needs-triage"]
+title: "[Task]: "
+type: Task
+labels: ["needs-triage"]
 body:
   - type: markdown
     attributes:
       value: |
         One deliverable that fits in about a week. Larger work is an Epic.
-        Issues are public: never paste passwords, keys or tokens. Report security problems [privately](https://github.com/krafterlabs/.github/blob/master/SECURITY.md).
+        Issues are public: never paste passwords or keys. Report security problems [privately](https://github.com/krafterlabs/.github/blob/master/SECURITY.md).
   - type: dropdown
     id: product
     attributes:
