@@ -105,13 +105,10 @@ label product:freehold 0e8a16 "Freehold"
 label product:acp 006b75 "ACP"
 label product:organisation c5def5 "Organisation-wide"
 
-# 7. Turn on the add-to-project workflow
-gh variable set PROJECT_URL --repo "$ORG/$REPO" --body "$url" >/dev/null
-
 cat <<EOF
 
 Done: $url
 Finish by hand (see docs/agile.md, "Setup"):
-  1. Add the secret:  gh secret set PROJECT_TOKEN --repo $ORG/$REPO
-  2. In the project UI, set workflows, the roadmap dates and WIP limits.
+  1. In the project UI, open Workflows, then "Auto-add to project": pick $REPO, filter is:issue, turn it on.
+  2. Set the other workflows, the roadmap dates and WIP limits.
 EOF
