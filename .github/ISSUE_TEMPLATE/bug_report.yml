@@ -1,91 +1,78 @@
 name: "🐛 Bug Report"
-description: File a verified technical bug report
+description: Something is broken
 title: "[Bug]: "
-labels: ["bug"]
+labels: ["bug", "needs-triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for reporting an issue. Please provide exact environmental characteristics so we can safely isolate the regression.
-
+        Thanks for reporting. Short answers are fine.
+        Issues are public: never paste passwords, keys or tokens. Report security problems [privately](https://github.com/krafterlabs/.github/blob/master/SECURITY.md).
   - type: dropdown
     id: product
     attributes:
-      label: "Product"
-      description: "Which product does this bug affect?"
+      label: Product
       options:
-        - freehold
+        - Freehold
+        - ACP
+        - Organisation
     validations:
       required: true
-
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: "What did you do, and what went wrong?"
+      placeholder: |
+        1. I opened...
+        2. I clicked...
+        3. I saw...
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is this a problem?
+      description: "What did you expect instead?"
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      description: "How much does this affect you?"
+      options:
+        - "I cannot use the product"
+        - "A feature is broken, no workaround"
+        - "A feature is broken, I have a workaround"
+        - "Minor or cosmetic"
+    validations:
+      required: true
   - type: input
     id: environment
     attributes:
-      label: "Environment / OS Version"
-      placeholder: "e.g., macOS Sequoia 15.1, Windows 11, Ubuntu 22.04"
-      description: "Operating system and version where you encountered this bug"
+      label: Version and system
+      placeholder: "e.g. v1.2.3, macOS 15.1, Chrome 140"
     validations:
       required: true
-
-  - type: input
-    id: product_version
-    attributes:
-      label: "Product Version"
-      placeholder: "e.g., v1.2.3"
-      description: "Version of the product you are using"
-    validations:
-      required: true
-
   - type: textarea
-    id: reproduction_steps
+    id: how
     attributes:
-      label: "Steps to Reproduce"
-      description: "Provide an ordered, step-by-step description of how to trigger the bug"
-      placeholder: |
-        1. Open the product
-        2. Navigate to X feature
-        3. Click button Y
-        4. Observe unexpected behavior Z
+      label: How could it be fixed? (optional)
+      description: "Ideas, workarounds you tried, or how we would know it is fixed."
     validations:
-      required: true
-
-  - type: textarea
-    id: expected_behavior
-    attributes:
-      label: "Expected Behavior"
-      description: "What should happen instead?"
-      placeholder: "The application should..."
-    validations:
-      required: true
-
-  - type: textarea
-    id: actual_behavior
-    attributes:
-      label: "Actual Behavior"
-      description: "What actually happens?"
-      placeholder: "Instead, the application..."
-    validations:
-      required: true
-
+      required: false
   - type: textarea
     id: logs
     attributes:
-      label: "Logs or Error Messages"
-      description: "Paste any relevant error messages, stack traces, or log output"
-      render: bash
-
-  - type: textarea
-    id: additional_context
-    attributes:
-      label: "Additional Context"
-      description: "Any other information that might help us debug this issue (screenshots, configuration, etc.)"
-
+      label: Logs or error messages (optional)
+      render: text
+    validations:
+      required: false
   - type: checkboxes
     id: validation
     attributes:
-      label: "Validation"
+      label: Before you submit
       options:
-        - label: "I have verified this bug occurs on the latest version of the product"
-          required: true
-        - label: "I have searched existing issues and this is not a duplicate"
+        - label: I searched existing issues and this is not a duplicate
           required: true

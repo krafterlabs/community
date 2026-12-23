@@ -9,6 +9,10 @@ This repository accepts **issues and feature requests only**. Please use the pro
 - [🐛 Bug Report](.github/ISSUE_TEMPLATE/bug_report.yml)
 - [💡 Feature Request](.github/ISSUE_TEMPLATE/feature_request.yml)
 
+Maintainers plan work with the [Work item](.github/ISSUE_TEMPLATE/work_item.yml) and [Epic](.github/ISSUE_TEMPLATE/epic.yml) forms. The full process is in [docs/agile.md](docs/agile.md).
+
+Every issue answers **What, Why, Impact** and, optionally for reporters, **How**.
+
 ### Guidelines
 
 - **Select your product** from the dropdown in the issue template
@@ -30,10 +34,10 @@ This repository accepts **issues and feature requests only**. Please use the pro
 
 Once you file an issue:
 
-1. Our team will triage it and add a product label
-2. If it's a bug, we'll investigate and work on a fix in the private product repository
-3. When resolved, a fix will be included in the next release
-4. You can track progress via the [public roadmap](../../projects)
+1. We triage it weekly, add a product label and place it on the board
+2. If accepted, it moves through Ready, In progress and In review
+3. When done, the change is included in the next release
+4. You can track progress via the [public roadmap](https://github.com/orgs/krafterlabs/projects)
 
 
 
