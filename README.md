@@ -1,16 +1,14 @@
 # Community
 
-Public hub for issue tracking, feature requests, and product releases across all Harshit's projects.
+Public hub for issue tracking, feature requests, and product releases for Krafter Labs products.
 
 ## What is this repo?
 
 This is a **control plane repository**—it contains no source code. It serves as:
 
 - **Issue tracker** for bugs and feature requests (unified across all products)
-- **Release hub** for compiled binaries and assets from private product repositories
-- **Public roadmap** (GitHub Projects) showing timelines for upcoming work
-
-Your actual product code lives in private repositories and is never exposed here.
+- **Release hub** for compiled binaries and release assets
+- **Public roadmap** (GitHub Projects) showing upcoming work
 
 ## How to report issues
 
@@ -29,11 +27,14 @@ Download the pre-built assets for your platform from the release page.
 
 Example release tags:
 - `freehold-v1.0.0` — Freehold release
-- `product-2-v2.1.0` — Product 2 release
 
 ## Roadmap & timeline
 
 View the public roadmap at [Projects](https://github.com/orgs/krafterlabs/projects) to see what's being worked on and when features are expected to ship.
+
+## How we work
+
+See [docs/agile.md](docs/agile.md) for the board, issue format and weekly cycle.
 
 ## Contributing
 
@@ -45,4 +46,4 @@ Please review our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ---
 
-**Note:** This repository is read-only for external users. Issues and feature requests can be filed via the templates above. Pull requests are not accepted here.
+**Note:** This repository is read-only for external users. Issues and feature requests can be filed via the templates above. External pull requests are not accepted.
