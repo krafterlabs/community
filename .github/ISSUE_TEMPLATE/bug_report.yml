@@ -1,13 +1,14 @@
 name: "🐛 Bug Report"
 description: Something is broken
 title: "[Bug]: "
-labels: ["bug", "needs-triage"]
+type: Bug
+labels: ["needs-triage"]
 body:
   - type: markdown
     attributes:
       value: |
         Thanks for reporting. Short answers are fine.
-        Issues are public: never paste passwords, keys or tokens. Report security problems [privately](https://github.com/krafterlabs/.github/blob/master/SECURITY.md).
+        Issues are public: never paste passwords or keys. Report security problems [privately](https://github.com/krafterlabs/.github/blob/master/SECURITY.md).
   - type: dropdown
     id: product
     attributes:
