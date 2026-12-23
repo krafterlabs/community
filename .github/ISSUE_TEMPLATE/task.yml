@@ -10,12 +10,13 @@ body:
         One deliverable that fits in about a week. Larger work is an Epic.
         Issues are public: never paste passwords or keys. Report security problems [privately](https://github.com/krafterlabs/.github/blob/master/SECURITY.md).
   - type: dropdown
-    id: product
+    id: team
     attributes:
-      label: Product
+      label: Team
       options:
         - Freehold
         - ACP
+        - Touchstone
         - Organisation
     validations:
       required: true

@@ -1,8 +1,7 @@
 name: "🗺 Epic"
 description: A goal made of several tickets (maintainers)
 title: "[Epic]: "
-type: Epic
-labels: ["needs-triage"]
+labels: ["epic", "needs-triage"]
 body:
   - type: markdown
     attributes:
@@ -10,12 +9,13 @@ body:
         Add the tickets as sub-issues after creating the epic.
         Issues are public: never paste passwords or keys. Report security problems [privately](https://github.com/krafterlabs/.github/blob/master/SECURITY.md).
   - type: dropdown
-    id: product
+    id: team
     attributes:
-      label: Product
+      label: Team
       options:
         - Freehold
         - ACP
+        - Touchstone
         - Organisation
     validations:
       required: true

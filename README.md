@@ -15,10 +15,9 @@ This is a **control plane repository**—it contains no source code. It serves a
 Use the issue templates to file a bug or request a feature:
 
 - **[🐛 Bug Report](https://github.com/krafterlabs/community/issues/new?template=bug_report.yml)** — something is broken
-- **[❓ Issue](https://github.com/krafterlabs/community/issues/new?template=issue.yml)** — a problem or question
 - **[💡 Feature Request](https://github.com/krafterlabs/community/issues/new?template=feature_request.yml)** — suggest an improvement
 
-When filing an issue, **select your product name** from the dropdown. This helps us route your feedback to the right team.
+When filing an issue, **select your team** (the product) from the dropdown. This helps us route your feedback to the right team.
 
 ## Where to find releases
 
