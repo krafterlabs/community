@@ -6,10 +6,10 @@ Thank you for your interest in contributing to this community.
 
 This repository accepts **issues and feature requests only**. Please use the provided issue templates:
 
-- [🐛 Bug Report](https://github.com/krafterlabs/.github/blob/master/.github/ISSUE_TEMPLATE/bug_report.yml)
-- [💡 Feature Request](https://github.com/krafterlabs/.github/blob/master/.github/ISSUE_TEMPLATE/feature_request.yml)
+- [🐛 Bug Report](https://github.com/krafterlabs/community/issues/new?template=bug_report.yml)
+- [💡 Feature Request](https://github.com/krafterlabs/community/issues/new?template=feature_request.yml)
 
-Maintainers plan work with the [Task](https://github.com/krafterlabs/.github/blob/master/.github/ISSUE_TEMPLATE/task.yml) and [Epic](https://github.com/krafterlabs/.github/blob/master/.github/ISSUE_TEMPLATE/epic.yml) forms. The full process is in [docs/agile.md](docs/agile.md).
+Maintainers plan work with the [Task](https://github.com/krafterlabs/community/issues/new?template=task.yml) and [Epic](https://github.com/krafterlabs/community/issues/new?template=epic.yml) forms. The full process is in [docs/agile.md](docs/agile.md).
 
 Every issue answers **What, Why, Impact** and, optionally for reporters, **How**.
 
