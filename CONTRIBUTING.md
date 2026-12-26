@@ -34,7 +34,7 @@ Every issue answers **What, Why, Impact** and, optionally for reporters, **How**
 
 Once you file an issue:
 
-1. We triage it weekly, set its type and team and place it on the board
+1. We triage it weekly, set its type and priority and place it on the board
 2. If accepted, it moves through To Do, In Progress and Done
 3. When done, the change is included in the next release
 4. You can track progress on the issue itself
