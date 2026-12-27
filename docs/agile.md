@@ -25,13 +25,13 @@ Epic → Feature → Story → Task, joined with sub-issues. Story is optional: 
 | Task | One piece of work | Story or Feature |
 | Bug | Something that behaves wrongly | Feature, or none |
 
-- **Product:** the built-in Repository field. No Team field.
+- **Product:** the Product field: Freehold, ACP, Touchstone or Organisation. No Team field.
 - **Milestone:** a release the work aims at, per repository. It is not a level.
 - **Labels:** `needs-triage`, and `P0`, `P1`, `P2`, matching Priority.
 
 ## Views
 
-One project, two table views and a chart. Both tables are grouped by Repository and sorted by Priority.
+One project, two table views and a chart. Both tables are grouped by Product and sorted by Priority.
 
 | View | Where | Shows |
 |---|---|---|
@@ -49,17 +49,17 @@ Table columns:
 | Priority | Organisation issue field: P0, P1, P2 |
 | Sub-issues progress | Built in |
 
-For one product, add `repo:krafterlabs/<name>` to the filter.
+For one product, add `product:<name>` to the filter.
 
 ## Public and private tickets
 
-Everything in this repository is public. Never file private work here.
+Every issue, task and feature is filed here, and everything here is public.
 
-- Private work is filed as an issue in the private repository of that code. A form adds it to the board if you can write to the board.
+- Two exceptions stay private, in the repository they change: infrastructure work, and security problems.
+- The board is public. People without repository access see only public issues, but they also see draft items, so keep none.
+- Issues filed here are added to the board automatically.
 - The forms do not apply to the API or CLI: run `gh issue create --project "Krafter Labs"`.
-- Public issues filed in `community` are added automatically.
-- Keep the board private. On a public board, people without repository access cannot see private issues, but they can see draft items and the board itself.
-- Keep a private epic and its tickets in private repositories.
+- Each issue names its product. The board groups by the Product field.
 
 ## Access
 
