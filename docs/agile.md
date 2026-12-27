@@ -31,9 +31,16 @@ Checked December 2026. GitHub figures come from [GitHub's docs](https://docs.git
 
 Labels: `epic` (there is no Epic issue type), `needs-triage`, and `P0`/`P1` until Priority is filled.
 
-## The view
+## Views
 
-One project, one table view.
+One project, two views.
+
+| View | Layout | Filter |
+|---|---|---|
+| Table | Columns below, sorted by Priority | `is:issue is:open` |
+| Kanban | One column per Status | `is:issue` |
+
+Table columns:
 
 | Column | Source |
 |---|---|
@@ -42,7 +49,7 @@ One project, one table view.
 | Priority | Organisation issue field: Urgent, High, Medium, Low |
 | Sub-issues progress | Built in |
 
-Sort by Priority. For one product, filter `repo:krafterlabs/<name>`.
+For one product, add `repo:krafterlabs/<name>` to the filter.
 
 ## Public and private tickets
 
@@ -119,7 +126,7 @@ Once, by an organisation owner, in the browser:
 1. **Organisation → Projects → New project → Table.** Name it `Krafter Labs` and keep it private.
 2. Set the **Status** options to To Do, In Progress, Done, Blocked.
 3. In the table, **+ → Add field → Priority**.
-4. In the view menu, show only the four columns, sort by Priority and **Save changes**.
+4. Create the two views above and delete any others.
 
 Then in the project's **Workflows**:
 
