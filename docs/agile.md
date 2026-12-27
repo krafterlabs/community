@@ -38,7 +38,7 @@ One project, two views, both grouped by Repository: each repository is its own s
 | View | Layout | Filter |
 |---|---|---|
 | Table | Columns below, sorted by Priority | `is:issue is:open` |
-| Kanban | One column per Status | `is:issue` |
+| Kanban | One column per Status; cards show Type, Priority and Sub-issues progress, sorted by Priority | `is:issue` |
 
 Table columns:
 
