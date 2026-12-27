@@ -33,7 +33,7 @@ Labels: `epic` (there is no Epic issue type), `needs-triage`, and `P0`/`P1` unti
 
 ## Views
 
-One project, two views.
+One project, two views, both grouped by Repository: each repository is its own section.
 
 | View | Layout | Filter |
 |---|---|---|
@@ -46,7 +46,6 @@ Table columns:
 |---|---|
 | Title | The issue |
 | Type | Built-in issue type: Task, Bug, Feature. Epics have the `epic` label instead |
-| Repository | Built in. Shows which project the issue belongs to |
 | Status | Project field: To Do, In Progress, Done, Blocked |
 | Priority | Organisation issue field: Urgent, High, Medium, Low |
 | Sub-issues progress | Built in |
