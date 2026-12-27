@@ -33,12 +33,13 @@ Labels: `epic` (there is no Epic issue type), `needs-triage`, and `P0`, `P1`, `P
 
 ## Views
 
-One project, two views, both grouped by Repository: each repository is its own section.
+One project, two table views and a chart. Both tables are grouped by Repository and sorted by Priority.
 
-| View | Layout | Filter |
+| View | Where | Shows |
 |---|---|---|
-| Table | Columns below, sorted by Priority | `is:issue is:open` |
-| Kanban | One column per Status; cards show Type, Priority and Sub-issues progress, sorted by Priority | `is:issue` |
+| Open | Tab | `is:issue is:open`: work to do or in progress |
+| All | Tab | `is:issue`: everything, closed included |
+| Progress | **Insights** button, Burn up chart | Open and completed over time |
 
 Table columns:
 
@@ -127,7 +128,7 @@ Once, by an organisation owner, in the browser:
 1. **Organisation → Projects → New project → Table.** Name it `Krafter Labs` and keep it private.
 2. Set the **Status** options to To Do, In Progress, Done, Blocked.
 3. In the table, **+ → Add field → Priority**.
-4. Create the two views above and delete any others.
+4. Create the two table views above and delete any others.
 
 Then in the project's **Workflows**:
 
