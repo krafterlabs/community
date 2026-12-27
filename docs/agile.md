@@ -45,6 +45,7 @@ Table columns:
 | Column | Source |
 |---|---|
 | Title | The issue |
+| Type | Built-in issue type: Task, Bug, Feature. Epics have the `epic` label instead |
 | Repository | Built in. Shows which project the issue belongs to |
 | Status | Project field: To Do, In Progress, Done, Blocked |
 | Priority | Organisation issue field: Urgent, High, Medium, Low |
