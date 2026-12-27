@@ -1,6 +1,6 @@
 # How we work
 
-GitHub Issues and one organisation project, "Krafter Labs Roadmap". Free plan.
+GitHub Issues and two organisation projects: the public "Krafter Labs Roadmap" and "Krafter Labs Private". Free plan.
 
 ## Why GitHub Projects
 
@@ -33,7 +33,7 @@ Epic → Feature → Story → Task, joined with sub-issues. Story is optional: 
 
 | What | Rule | Example |
 |---|---|---|
-| Board | `Krafter Labs Roadmap`. One board only. | |
+| Board | `Krafter Labs Roadmap` (public, `community` only) and `Krafter Labs Private` (private repositories). No others. | |
 | View | What it shows, ending in "work" | Open work, All work |
 | Epic | The outcome, as a short phrase | One-step install |
 | Feature | What a user can do, starting with a verb | Auto-pass low-risk pull requests |
@@ -45,7 +45,7 @@ Titles are in sentence case, with no `[Type]:` or `feat:` prefix, no product nam
 
 ## Views
 
-One project, two table views and a chart. Both tables are grouped by Product and sorted by Priority.
+The roadmap has two table views and a chart. Both tables are grouped by Product and sorted by Priority.
 
 | View | Where | Shows |
 |---|---|---|
@@ -70,8 +70,9 @@ For one product, add `product:<name>` to the filter.
 Every issue, task and feature is filed here, and everything here is public.
 
 - Two exceptions stay private, in the repository they change: infrastructure work, and security problems.
-- The board is public. People without repository access see only public issues, but they also see draft items, so keep none.
-- Issues filed here are added to the board automatically.
+- The roadmap is public and holds only `community` issues. Keep no draft items on it: everyone sees them.
+- Private issues go on `Krafter Labs Private`.
+- Auto-add puts `community` issues on the roadmap. Private issues are not covered by the forms; add them to the private board.
 - The forms do not apply to the API or CLI: run `gh issue create --project "Krafter Labs Roadmap"`.
 - Each issue names its product. The board groups by the Product field.
 
@@ -137,7 +138,7 @@ Pull requests describe What, Why, Impact and Release notes, and link the issue: 
 
 Once, by an organisation owner, in the browser:
 
-1. **Organisation → Projects → New project → Table.** Name it `Krafter Labs` and keep it private.
+1. **Organisation → Projects → New project → Table.** Create `Krafter Labs Roadmap` (public) and `Krafter Labs Private` (private).
 2. Set the **Status** options to To Do, In Progress, Done, Blocked.
 3. In the table, **+ → Add field → Priority**.
 4. Create the two table views above and delete any others.
@@ -146,7 +147,7 @@ Then in the project's **Workflows**:
 
 | Workflow | Setting |
 |---|---|
-| Auto-add to project | `community`, filter `is:issue`. Free allows one. The issue forms add their issues from any repository to the board, for people who can write to it. Use **Add item** for the rest |
+| Auto-add to project | `community`, filter `is:issue`. Free allows one. Set it on each project. Use **Add item** for the rest |
 | Item added to project | Status: To Do |
 | Item closed, Pull request merged | Status: Done |
 | Auto-archive items | `is:closed updated:<@today-4w` |
