@@ -45,6 +45,7 @@ Table columns:
 | Column | Source |
 |---|---|
 | Title | The issue |
+| Repository | Built in. Shows which project the issue belongs to |
 | Status | Project field: To Do, In Progress, Done, Blocked |
 | Priority | Organisation issue field: Urgent, High, Medium, Low |
 | Sub-issues progress | Built in |
