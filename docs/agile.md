@@ -29,7 +29,7 @@ Checked December 2026. GitHub figures come from [GitHub's docs](https://docs.git
 | Task | Work that has to happen: test, set up, decide, research |
 | Bug | Something that behaves wrongly |
 
-Labels: `epic` (there is no Epic issue type), `needs-triage`, and `P0`/`P1` until Priority is filled.
+Labels: `epic` (there is no Epic issue type), `needs-triage`, and `P0`, `P1`, `P2`, matching Priority.
 
 ## Views
 
@@ -47,7 +47,7 @@ Table columns:
 | Title | The issue |
 | Type | Built-in issue type: Task, Bug, Feature. Epics have the `epic` label instead |
 | Status | Project field: To Do, In Progress, Done, Blocked |
-| Priority | Organisation issue field: Urgent, High, Medium, Low |
+| Priority | Organisation issue field: P0, P1, P2 |
 | Sub-issues progress | Built in |
 
 For one product, add `repo:krafterlabs/<name>` to the filter.
@@ -74,7 +74,7 @@ A pull request that says `Closes #N` (or `Closes owner/repo#N`) is linked to the
 
 ## Triage
 
-Weekly, and sooner for Urgent. Filter `label:needs-triage`, then for each issue:
+Weekly, and sooner for P0. Filter `label:needs-triage`, then for each issue:
 
 1. Close duplicates and out-of-scope requests, with a reason.
 2. Ask for missing information.
@@ -133,7 +133,7 @@ Then in the project's **Workflows**:
 
 | Workflow | Setting |
 |---|---|
-| Auto-add to project | `community`, filter `is:issue`. Free allows one. It skips issues that already exist: use **Add item** for those |
+| Auto-add to project | `community`, filter `is:issue`. Free allows one. The issue forms add their issues from any repository to the board, for people who can write to it. Use **Add item** for the rest |
 | Item added to project | Status: To Do |
 | Item closed, Pull request merged | Status: Done |
 | Auto-archive items | `is:closed updated:<@today-4w` |
