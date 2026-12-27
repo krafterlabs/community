@@ -6,10 +6,10 @@ Thank you for your interest in contributing to this community.
 
 This repository accepts **issues and feature requests only**. Please use the provided issue templates:
 
-- [🐛 Bug Report](https://github.com/krafterlabs/.github/blob/master/.github/ISSUE_TEMPLATE/bug_report.yml)
-- [💡 Feature Request](https://github.com/krafterlabs/.github/blob/master/.github/ISSUE_TEMPLATE/feature_request.yml)
+- [🐛 Bug Report](https://github.com/krafterlabs/community/issues/new?template=bug_report.yml)
+- [💡 Feature Request](https://github.com/krafterlabs/community/issues/new?template=feature_request.yml)
 
-Maintainers plan work with the [Task](https://github.com/krafterlabs/.github/blob/master/.github/ISSUE_TEMPLATE/task.yml) and [Epic](https://github.com/krafterlabs/.github/blob/master/.github/ISSUE_TEMPLATE/epic.yml) forms. The full process is in [docs/agile.md](docs/agile.md).
+Maintainers plan work with the [Task](https://github.com/krafterlabs/community/issues/new?template=task.yml) and [Epic](https://github.com/krafterlabs/community/issues/new?template=epic.yml) forms. The full process is in [docs/agile.md](docs/agile.md).
 
 Every issue answers **What, Why, Impact** and, optionally for reporters, **How**.
 
@@ -34,7 +34,7 @@ Every issue answers **What, Why, Impact** and, optionally for reporters, **How**
 
 Once you file an issue:
 
-1. We triage it weekly, set its type and team and place it on the board
+1. We triage it weekly, set its type and priority and place it on the board
 2. If accepted, it moves through To Do, In Progress and Done
 3. When done, the change is included in the next release
 4. You can track progress on the issue itself
