@@ -15,21 +15,19 @@ Checked December 2026. GitHub figures come from [GitHub's docs](https://docs.git
 
 ## Grouping
 
-| Level | GitHub feature |
-|---|---|
-| Product | Built-in **Repository** field. No Team field |
-| Epic | Issue labelled `epic`, with sub-issues |
-| Ticket | Sub-issue, or a standalone issue |
-| Release | Milestone, per repository, named like the release tag |
+Epic → Feature → Story → Task, joined with sub-issues. Story is optional: small work goes Feature → Task.
 
-| Type | Use |
-|---|---|
-| Epic | A large goal split into features, tasks and bugs |
-| Feature | Something new a user can see or do |
-| Task | Work that has to happen: test, set up, decide, research |
-| Bug | Something that behaves wrongly |
+| Type | Use | Parent |
+|---|---|---|
+| Epic | A big goal, weeks to months | None |
+| Feature | Something a user can use | Epic |
+| Story | One user need, a few days: "As a ..., I want ..., so that ..." | Feature |
+| Task | One piece of work | Story or Feature |
+| Bug | Something that behaves wrongly | Feature, or none |
 
-Labels: `epic` (there is no Epic issue type), `needs-triage`, and `P0`, `P1`, `P2`, matching Priority.
+- **Product:** the built-in Repository field. No Team field.
+- **Milestone:** a release the work aims at, per repository. It is not a level.
+- **Labels:** `needs-triage`, and `P0`, `P1`, `P2`, matching Priority.
 
 ## Views
 
@@ -46,7 +44,7 @@ Table columns:
 | Column | Source |
 |---|---|
 | Title | The issue |
-| Type | Built-in issue type: Task, Bug, Feature. Epics have the `epic` label instead |
+| Type | Built-in issue type: Epic, Feature, Story, Task, Bug |
 | Status | Project field: To Do, In Progress, Done, Blocked |
 | Priority | Organisation issue field: P0, P1, P2 |
 | Sub-issues progress | Built in |
