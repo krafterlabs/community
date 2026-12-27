@@ -1,49 +1,21 @@
 # Community
 
-Public hub for issue tracking, feature requests, and product releases for Krafter Labs products.
+The one place for bugs, ideas and progress across Krafter Labs products: Freehold, ACP and Touchstone. It holds no source code.
 
-## What is this repo?
+| I want to | Go to |
+|---|---|
+| Report a bug | [Bug form](https://github.com/krafterlabs/community/issues/new?template=bug_report.yml) |
+| Suggest a feature | [Feature form](https://github.com/krafterlabs/community/issues/new?template=feature_request.yml) |
+| See what is being worked on | [Krafter Labs Roadmap](https://github.com/orgs/krafterlabs/projects/3) |
+| Report a security problem | [Security policy](https://github.com/krafterlabs/.github/blob/master/SECURITY.md), never an issue |
 
-This is a **control plane repository**—it contains no source code. It serves as:
+Pick your product in the form. Everything here is public, so leave out passwords, keys and personal information.
 
-- **Issue tracker** for bugs and feature requests (unified across all products)
-- **Release hub** for compiled binaries and release assets
-- **Public record** of accepted work and its progress
+## More
 
-## How to report issues
+- [How we work](docs/agile.md): board, hierarchy and names
+- [Contributing](CONTRIBUTING.md)
+- [Code of Conduct](https://github.com/krafterlabs/.github/blob/master/CODE_OF_CONDUCT.md)
+- [Licence](LICENSE)
 
-Use the issue templates to file a bug or request a feature:
-
-- **[🐛 Bug Report](https://github.com/krafterlabs/community/issues/new?template=bug_report.yml)** — something is broken
-- **[💡 Feature Request](https://github.com/krafterlabs/community/issues/new?template=feature_request.yml)** — suggest an improvement
-
-When filing an issue, **select your team** (the product) from the dropdown. This helps us route your feedback to the right team.
-
-## Where to find releases
-
-All product releases are published under the [Releases](https://github.com/krafterlabs/community/releases) tab of this repository, organized by product and version tag.
-
-Download the pre-built assets for your platform from the release page.
-
-Example release tags:
-- `freehold-v1.0.0` — Freehold release
-
-## Roadmap & timeline
-
-Follow the [open epics](https://github.com/krafterlabs/community/issues?q=is%3Aissue+is%3Aopen+label%3Aepic) and [milestones](https://github.com/krafterlabs/community/milestones) to see what is being worked on.
-
-## How we work
-
-See [docs/agile.md](docs/agile.md) for the board, issue format and weekly cycle.
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-## Code of Conduct
-
-Please review our [Code of Conduct](CODE_OF_CONDUCT.md).
-
----
-
-**Note:** This repository is read-only for external users. Issues and feature requests can be filed via the templates above. External pull requests are not accepted.
+External pull requests are not accepted.

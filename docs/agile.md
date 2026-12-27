@@ -1,6 +1,6 @@
 # How we work
 
-GitHub Issues and one organisation project, "Krafter Labs". Free plan.
+GitHub Issues and one organisation project, "Krafter Labs Roadmap". Free plan.
 
 ## Why GitHub Projects
 
@@ -29,14 +29,28 @@ Epic → Feature → Story → Task, joined with sub-issues. Story is optional: 
 - **Milestone:** a release the work aims at, per repository. It is not a level.
 - **Labels:** `needs-triage`, and `P0`, `P1`, `P2`, matching Priority.
 
+## Names
+
+| What | Rule | Example |
+|---|---|---|
+| Board | `Krafter Labs Roadmap`. One board only. | |
+| View | What it shows, ending in "work" | Open work, All work |
+| Epic | The outcome, as a short phrase | One-step install |
+| Feature | What a user can do, starting with a verb | Auto-pass low-risk pull requests |
+| Story | The need in a few words; the "As a ..." sentence goes in the body | Waive a blocked rule |
+| Task | A verb and an object | Test the Windows installer |
+| Bug | What goes wrong | Search misses notes with accents |
+
+Titles are in sentence case, with no `[Type]:` or `feat:` prefix, no product name unless the title is unclear without it, and no full stop. The type and product have their own fields. Commits and pull requests keep Conventional Commits.
+
 ## Views
 
 One project, two table views and a chart. Both tables are grouped by Product and sorted by Priority.
 
 | View | Where | Shows |
 |---|---|---|
-| Open | Tab | `is:issue is:open`: work to do or in progress |
-| All | Tab | `is:issue`: everything, closed included |
+| Open work | Tab | `is:issue is:open`: work to do or in progress |
+| All work | Tab | `is:issue`: everything, closed included |
 | Progress | **Insights** button, Burn up chart | Open and completed over time |
 
 Table columns:
@@ -58,7 +72,7 @@ Every issue, task and feature is filed here, and everything here is public.
 - Two exceptions stay private, in the repository they change: infrastructure work, and security problems.
 - The board is public. People without repository access see only public issues, but they also see draft items, so keep none.
 - Issues filed here are added to the board automatically.
-- The forms do not apply to the API or CLI: run `gh issue create --project "Krafter Labs"`.
+- The forms do not apply to the API or CLI: run `gh issue create --project "Krafter Labs Roadmap"`.
 - Each issue names its product. The board groups by the Product field.
 
 ## Access

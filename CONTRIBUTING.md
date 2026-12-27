@@ -15,10 +15,10 @@ Every issue answers **What, Why, Impact** and, optionally for reporters, **How**
 
 ### Guidelines
 
-- **Select your team** (the product) from the dropdown in the issue template
+- **Select your product** from the dropdown in the issue form
 - **Be specific** — include reproduction steps for bugs, detailed use cases for features
 - **Check existing issues** before filing to avoid duplicates
-- **Be respectful** — see [Code of Conduct](CODE_OF_CONDUCT.md)
+- **Be respectful** — see [Code of Conduct](https://github.com/krafterlabs/.github/blob/master/CODE_OF_CONDUCT.md)
 
 
 
@@ -26,7 +26,7 @@ Every issue answers **What, Why, Impact** and, optionally for reporters, **How**
 
 - Source code or patches (this repository contains no code)
 - Private or sensitive information (API keys, credentials, internal config)
-- Pre-compiled binaries or large files (use the Releases tab instead)
+- Pre-compiled binaries or large files
 
 
 
